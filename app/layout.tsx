@@ -31,9 +31,11 @@ export default function RootLayout({
       >
        
         <ThemeProvider
-          attribute="class"           // adds .dark to <html>
+          attribute="data-theme"           // adds .dark to <html>
           defaultTheme="system"       // or "dark" / "light"
           enableSystem
+          storageKey="my-app-theme"        // optional but recommended
+          themes={["light", "dark", "blue"]} // ← important: list all possible values
           disableTransitionOnChange   // ← prevents flash during toggle
         >
            <NavBar />
