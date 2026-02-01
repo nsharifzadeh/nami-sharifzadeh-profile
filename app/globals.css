@@ -4,46 +4,42 @@
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 @custom-variant blue (&:where([data-theme="blue"], [data-theme="blue"] *));
 
-/* ────────────────────────────────────────────────
-   Base / light theme
-───────────────────────────────────────────────── */
+/* Light */
 :root,
 [data-theme="light"] {
-  --background: #e4e4d9;
-  --foreground: #171717;
+  --background: #ffffff;        /* crisp white */
+  --foreground: #0f172a;        /* slate-950, deep but not black */
 
-  --muted:    #e0e2d9;
-  --muted-fg: #4b5563;
-  --accent:   #a3b18a;
+  --muted:    #f1f5f9;          /* slate-100 – very light gray-blue */
+  --muted-fg: #64748b;          /* slate-500 – readable secondary text */
+
+  --accent:   #3b82f6;          /* blue-500 – vibrant but not neon */
+  --accent-fg: #ffffff;         /* white text on accent */
+}
+
+/* Classic Dark (neutral-warm dark) */
+[data-theme="dark"] {
+  --background: #0f172a;        /* slate-950 – deep blue-black (modern favorite) */
+  --foreground: #f1f5f9;        /* slate-100 – soft off-white */
+
+  --muted:    #1e293b;          /* slate-800 – subtle dark panel */
+  --muted-fg: #94a3b8;          /* slate-400 – good contrast */
+
+  --accent:   #60a5fa;          /* blue-400 – slightly lighter for dark mode pop */
   --accent-fg: #ffffff;
 }
 
-/* ────────────────────────────────────────────────
-   Classic dark theme
-───────────────────────────────────────────────── */
-[data-theme="dark"] {
-  --background: #171717;
-  --foreground: #e4e4d9;
-
-  --muted:    #262626;
-  --muted-fg: #a1a1aa;
-  --accent:   #4a5d3f;
-  --accent-fg: #e0e7ff;
-}
-
-/* ────────────────────────────────────────────────
-   Blue dark theme (your new one)
-───────────────────────────────────────────────── */
+/* Blue (vibrant blue theme) */
 [data-theme="blue"] {
-  --background: #0f172a;        /* slate-950 */
+  --background: #0f172a;        /* same deep base */
   --foreground: #e2e8f0;        /* slate-200 */
 
   --muted:    #1e293b;          /* slate-800 */
   --muted-fg: #94a3b8;          /* slate-400 */
-  --accent:   #3b82f6;          /* blue-500 */
-  --accent-fg: #eff6ff;         /* blue-50 */
-}
 
+  --accent:   #60a5fa;          /* blue-400 – brighter/lighter in dark for better visibility */
+  --accent-fg: #ffffff;
+}
 /* ────────────────────────────────────────────────
    Make your semantic colors follow the current theme
 ───────────────────────────────────────────────── */
