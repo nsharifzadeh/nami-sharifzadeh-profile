@@ -1,8 +1,9 @@
 'use client';
-import { CodeBracketIcon, SunIcon, Bars3Icon, MoonIcon  } from "@heroicons/react/16/solid";
+import { CodeBracketIcon, SunIcon, Bars3Icon, MoonIcon } from "@heroicons/react/16/solid";
 import NavLinks from "./nav-links";
 import { useTheme } from "next-themes"
 import { useState, useLayoutEffect } from "react";
+import MobileNav from "./mobile-nav";
 
 export default function NavBar() {
 
@@ -25,25 +26,24 @@ export default function NavBar() {
           <CodeBracketIcon className="h-6 w-6 mr-2" />
           <h3 className="font-semibold md:text-lg">Nami Sharifzadeh</h3>
         </div>
-        <NavLinks/>
+        <NavLinks />
         <div className="grow" />
         <div className="flex items-center gap-4">
-      {dark ? (
-        <SunIcon
-          onClick={() => setTheme("light")}
-          className="text-yellow-400 hover:text-yellow-300 cursor-pointer w-6"
-        />
-      ) : (
-        <MoonIcon
-          onClick={() => setTheme("dark")}
-          className="text-gray-700 hover:text-gray-900 cursor-pointer w-6"
-        />
-      )}
-      <Bars3Icon className="dark:text-red-500 text-gray-800 w-6 ml-4 md:hidden" />
-    </div>
+          {dark ? (
+            <SunIcon
+              onClick={() => setTheme("light")}
+              className="text-yellow-400 hover:text-yellow-300 cursor-pointer w-6"
+            />
+          ) : (
+            <MoonIcon
+              onClick={() => setTheme("dark")}
+              className="text-gray-700 hover:text-gray-900 cursor-pointer w-6"
+            />
+          )}
+        </div>
+        <MobileNav />
       </div>
     </nav>
 
-    
   );
 }
