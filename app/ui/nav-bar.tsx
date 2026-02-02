@@ -4,11 +4,13 @@ import NavLinks from "./nav-links";
 import { useTheme } from "next-themes"
 import { useState, useLayoutEffect } from "react";
 import MobileNav from "./mobile-nav";
+import { useRouter } from 'next/navigation'
 
 export default function NavBar() {
 
   const { theme, setTheme } = useTheme()
   const [mounted, setMounted] = useState(false);
+  const router = useRouter();
 
   useLayoutEffect(() => {
     setMounted(true);
@@ -22,7 +24,7 @@ export default function NavBar() {
   return (
     <nav className="bg-background text-foreground muted:bg-muted muted:text-muted-fg accent:bg-accent accent:text-accent-fg p-4">
       <div className="container w-full mx-auto flex items-center gap-10">
-        <div className="flex items-center">
+        <div onClick={() => router.push('/')} className="flex items-center cursor-pointer">
           <CodeBracketIcon className="h-6 w-6 mr-2" />
           <h3 className="font-semibold md:text-lg">Nami Sharifzadeh</h3>
         </div>

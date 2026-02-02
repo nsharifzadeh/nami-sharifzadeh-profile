@@ -15,11 +15,11 @@ export default function MobileNav() {
   const toggleMenu = () => setIsOpen(!isOpen);
 
   return (
-    <div className="mobile-nav-container flex">
+    <>
       {/* Mobile Menu Button */}
       <button
         onClick={toggleMenu}
-        className="z-50 p-2 rounded-lg dark:bg-red-500 shadow-lg md:hidden"
+        className="z-50 p-2 rounded-lg dark:bg-red-500 md:hidden"
         aria-label="Toggle menu"
       >
         {isOpen ? (
@@ -38,7 +38,7 @@ export default function MobileNav() {
 
       {/* Mobile Menu */}
       <nav
-        className={`fixed top-0 right-0 h-full w-64 bg-background text-foregroundshadow-2xl z-40 transform transition-transform duration-300 ease-in-out md:hidden ${isOpen ? 'translate-x-0' : 'translate-x-full'
+        className={`fixed top-0 right-0 h-full w-64 bg-background text-foreground shadow-2xl z-40 transform transition-transform duration-300 ease-in-out md:hidden ${isOpen ? 'translate-x-0' : 'translate-x-full'
           }`}
       >
         <div className="flex flex-col h-full pt-20 px-6">
@@ -55,7 +55,7 @@ export default function MobileNav() {
   rounded-md px-3 py-1.5
   transition-colors"
               style={{
-                animationDelay: `${index * 50}ms`
+                animationDelay: `${index * 100}ms`
               }}
             >
               {item.name}
@@ -63,6 +63,6 @@ export default function MobileNav() {
           ))}
         </div>
       </nav>
-    </div>
+    </>
   );
 }
