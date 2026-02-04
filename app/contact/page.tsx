@@ -16,7 +16,7 @@ export default function Contact() {
             </h1>
 
             <p className="text-lg md:text-xl text-gray-700 dark:text-gray-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-              I'd love to hear from you! Feel free to reach out via email, social media, GitHub, LinkedIn, or the form below.
+              I&apos;d love to hear from you! Feel free to reach out via email, social media, GitHub, LinkedIn, or the form below.
             </p>
 
             {/* Social / Contact buttons */}
