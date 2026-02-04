@@ -4,31 +4,25 @@
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 @custom-variant blue (&:where([data-theme="blue"], [data-theme="blue"] *));
 
-/* Light */
-:root,
+/* Light theme */
 [data-theme="light"] {
-  --background: #ffffff;        /* crisp white */
-  --foreground: #0f172a;        /* slate-950, deep but not black */
-
-  --muted:    #f1f5f9;          /* slate-100 – very light gray-blue */
-  --muted-fg: #64748b;          /* slate-500 – readable secondary text */
-
-  --accent:   #3b82f6;          /* blue-500 – vibrant but not neon */
-  --accent-fg: #ffffff;         /* white text on accent */
+  --accent:     #3b82f6;       /* blue-500 */
+  --accent-fg:  #ffffff;       /* white text on accent */
+  --background: #ffffff;
+  --foreground: #111827;
+  --muted:      #f3f4f6;
+  --muted-fg:   #6b7280;
 }
 
-/* Classic Dark (neutral-warm dark) */
+/* Dark theme */
 [data-theme="dark"] {
-  --background: #0f172a;        /* slate-950 – deep blue-black (modern favorite) */
-  --foreground: #f1f5f9;        /* slate-100 – soft off-white */
-
-  --muted:    #1e293b;          /* slate-800 – subtle dark panel */
-  --muted-fg: #94a3b8;          /* slate-400 – good contrast */
-
-  --accent:   #60a5fa;          /* blue-400 – slightly lighter for dark mode pop */
-  --accent-fg: #ffffff;
+  --accent:     #60a5fa;       /* blue-400 – brighter for dark mode */
+  --accent-fg:  #ffffff;
+  --background: #0f172a;       /* slate-900 */
+  --foreground: #f1f5f9;
+  --muted:      #1e293b;       /* slate-800 */
+  --muted-fg:   #94a3b8;       /* slate-400 */
 }
-
 /* Blue (vibrant blue theme) */
 [data-theme="blue"] {
   --background: #0f172a;        /* same deep base */
