@@ -19,7 +19,7 @@ export default function MobileNav() {
       {/* Mobile Menu Button */}
       <button
         onClick={toggleMenu}
-        className="z-50 p-2 rounded-lg dark:bg-red-500 md:hidden"
+        className="z-50 p-2 rounded-lg dark:bg-red-500 md:hidden cursor-pointer"
         aria-label="Toggle menu"
       >
         {isOpen ? (
