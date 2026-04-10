@@ -31,7 +31,8 @@ export async function sendMessage(
     `;
     return { status: "success" };
   } catch (err) {
-    console.error("DB insert failed:", err);
+    const message = err instanceof Error ? err.message : String(err);
+    console.error("DB insert failed:", message);
     return { status: "error", message: "Something went wrong. Please try again." };
   }
 }
