@@ -1,4 +1,5 @@
 import Carousel, { CarouselSlide } from "./ui/carousel";
+import TypingHeadline from "./ui/typing-headline";
 
 const slides: CarouselSlide[] = [
   {
@@ -73,9 +74,7 @@ export default function Home() {
           <p className="text-sm font-semibold uppercase tracking-widest text-accent mb-4">
             Software Developer &amp; AI Enthusiast
           </p>
-          <h1 className="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight text-gray-900 dark:text-gray-100 mb-6">
-            Hi, I&apos;m <span className="text-accent">Nami</span>
-          </h1>
+          <TypingHeadline />
           <p className="text-lg md:text-xl text-gray-700 dark:text-gray-300 leading-relaxed max-w-2xl mx-auto mb-10">
             I build scalable web applications, cloud-native systems, and AI-assisted tools —
             with 10+ years of experience across enterprise software, logistics, and modern frontend development.

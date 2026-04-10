@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ContactForm from "@/app/ui/contact-form";
 
 export default function Contact() {
   return (
@@ -96,94 +97,7 @@ export default function Contact() {
         <div className="flex flex-col lg:flex-row gap-10 md:gap-12 lg:gap-16 px-4 sm:px-6 md:px-8 lg:px-10 py-10 md:py-12 max-w-6xl mx-auto">
           {/* Form side */}
           <div className="flex-1 order-2 lg:order-1">
-            <form className="space-y-9 md:space-y-10">
-              {/* Name */}
-              <div className="space-y-2">
-                <label
-                  htmlFor="name"
-                  className="block text-base md:text-lg font-medium"
-                >
-                  What&apos;s your name?
-                </label>
-                <input
-                  id="name"
-                  type="text"
-                  placeholder="Enter your name"
-                  className={`
-            w-full px-4 py-3 
-            border border-gray-300 rounded-lg 
-            focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500
-            placeholder:text-gray-400
-            transition-all duration-200
-            text-base
-          `}
-                />
-              </div>
-
-              {/* Email */}
-              <div className="space-y-2">
-                <label
-                  htmlFor="email"
-                  className="block text-base md:text-lg font-medium"
-                >
-                  What&apos;s your email address?
-                </label>
-                <input
-                  id="email"
-                  type="email"
-                  placeholder="hello@example.com"
-                  className={`
-            w-full px-4 py-3 
-            border border-gray-300 rounded-lg 
-            focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500
-            placeholder:text-gray-400
-            transition-all duration-200
-            text-base
-          `}
-                />
-              </div>
-
-              {/* Message */}
-              <div className="space-y-2">
-                <label
-                  htmlFor="message"
-                  className="block text-base md:text-lg font-medium"
-                >
-                  What&apos;s your question?
-                </label>
-                <textarea
-                  id="message"
-                  placeholder="Enter your message here..."
-                  rows={5}
-                  className={`
-            w-full px-4 py-3 
-            border border-gray-300 rounded-lg 
-            focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500
-            placeholder:text-gray-400
-            resize-y min-h-[120px]
-            transition-all duration-200
-            text-base
-          `}
-                />
-              </div>
-
-              {/* Optional: submit button */}
-              <div className="pt-4">
-                <button
-                  type="submit"
-                  className={`
-            px-7 py-3 bg-blue-600 text-white 
-            font-medium rounded-lg shadow-md
-            hover:bg-blue-700 active:bg-blue-800
-            focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2
-            transition-all duration-200
-            text-base md:text-lg
-          `}
-                >
-                  Send Message
-                </button>
-              </div>
-            </form>
+            <ContactForm />
           </div>
 
           {/* Image side */}
