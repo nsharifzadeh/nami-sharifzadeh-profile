@@ -62,6 +62,16 @@ const articles = [
     readTime: "6 min read",
     tags: ["Python", "Pandas", "Data Analysis", "Visualization"],
   },
+  {
+    category: "Cybersecurity",
+    categoryColor: "bg-rose-100 text-rose-700 dark:bg-rose-900/30 dark:text-rose-300",
+    title: "PassGAN: Password Cracking Using Machine Learning",
+    excerpt:
+      "An exploration of PassGAN, a deep learning model that uses Generative Adversarial Networks to generate password guesses without relying on traditional rule-based cracking methods. The research highlights how AI is shifting the threat landscape for credential security.",
+    readTime: "Dark Reading",
+    externalUrl: "https://www.darkreading.com/cybersecurity-analytics/passgan-password-cracking-using-machine-learning",
+    tags: ["Machine Learning", "GAN", "Password Security", "Threat Research", "Cybersecurity"],
+  },
 ];
 
 export default function Home() {
@@ -130,9 +140,20 @@ export default function Home() {
                 </div>
 
                 {/* Title */}
-                <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-3 leading-snug">
-                  {article.title}
-                </h3>
+                {"externalUrl" in article ? (
+                  <a
+                    href={article.externalUrl as string}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-3 leading-snug hover:text-accent transition-colors duration-150"
+                  >
+                    {article.title} ↗
+                  </a>
+                ) : (
+                  <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-3 leading-snug">
+                    {article.title}
+                  </h3>
+                )}
 
                 {/* Excerpt */}
                 <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed flex-1 mb-5">
