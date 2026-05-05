@@ -3,21 +3,31 @@ const certifications = [
     title: "Microsoft Python Development",
     issuer: "Microsoft",
     tags: ["Python", "Programming"],
+    pdfUrl: "/python-programming-fundamentals.pdf",
+  },
+  {
+    title: "Advanced Python Development",
+    issuer: "Microsoft",
+    tags: ["Python", "Advanced", "Programming"],
+    pdfUrl: "/advanced-python-development.pdf",
   },
   {
     title: "Supervised Machine Learning: Regression and Classification",
     issuer: "DeepLearning.AI / Coursera",
     tags: ["Machine Learning", "Python", "Data Science"],
+    pdfUrl: "/supervised-machine-learning-reg-class.pdf",
   },
   {
     title: "Advanced Learning Algorithms",
     issuer: "DeepLearning.AI / Coursera",
     tags: ["Neural Networks", "Machine Learning", "AI"],
+    pdfUrl: "/advanced-learning-algorithms.pdf",
   },
   {
     title: "Post Graduate Program in Cloud Computing",
     issuer: "Simplilearn",
     tags: ["AWS", "Azure", "Cloud", "DevOps"],
+    pdfUrl: "/cloud-computing-simplilearn.pdf",
   },
   {
     title: "Introduction to Linux LFS101",
@@ -117,19 +127,17 @@ export default function Certificates() {
                       </span>
                     ))}
                   </div>
-                  {"pdfUrl" in cert && cert.pdfUrl && (
-                    <a
-                      href={cert.pdfUrl as string}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-xs font-medium text-accent hover:underline"
-                    >
-                      <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3M3 17V7a2 2 0 012-2h6l2 2h6a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
-                      </svg>
-                      View Certificate
-                    </a>
-                  )}
+                  <a
+                    href={cert.pdfUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-xs font-medium text-accent hover:underline"
+                  >
+                    <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3M3 17V7a2 2 0 012-2h6l2 2h6a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+                    </svg>
+                    View Certificate
+                  </a>
                 </div>
               </div>
             ))}
