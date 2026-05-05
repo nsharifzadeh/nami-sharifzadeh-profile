@@ -5,6 +5,7 @@ const links = [
   { href: '/', label: 'Home' },
   { href: '/projects', label: 'Projects' },
   { href: '/about', label: 'About' },
+  { href: '/certificates', label: 'Certificates' },
   { href: '/contact', label: 'Contact' },
 ]
 export default function NavLinks() {

@@ -80,12 +80,6 @@ export default function About() {
     },
   ];
 
-  const certifications = [
-    "Microsoft Python Development",
-    "Supervised Machine Learning: Regression and Classification",
-    "Advanced Learning Algorithms",
-    "Post Graduate Program in Cloud Computing",
-  ];
 
   return (
     <div className="container mx-auto px-4 py-8">
@@ -165,46 +159,6 @@ export default function About() {
               </div>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* Education & Certifications */}
-      <section className="bg-white dark:bg-slate-900 py-12 md:py-16">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 md:px-8 grid grid-cols-1 md:grid-cols-2 gap-10">
-
-          {/* Education */}
-          <div>
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-100 mb-8">
-              <span className="text-accent">Education</span>
-            </h2>
-            <div className="space-y-6">
-              <div className="bg-gray-50 dark:bg-slate-800 rounded-xl p-6 border border-gray-200 dark:border-slate-700">
-                <p className="font-semibold text-gray-900 dark:text-gray-100">Bachelor of Science in Computer Engineering</p>
-                <p className="text-accent mt-1">Southern Illinois University Edwardsville</p>
-              </div>
-              <div className="bg-gray-50 dark:bg-slate-800 rounded-xl p-6 border border-gray-200 dark:border-slate-700">
-                <p className="text-sm font-semibold uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-1">Currently Pursuing</p>
-                <p className="font-semibold text-gray-900 dark:text-gray-100">Data Science &amp; Cybersecurity Programs</p>
-                <p className="text-accent mt-1">UCLA Extension</p>
-              </div>
-            </div>
-          </div>
-
-          {/* Certifications */}
-          <div>
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-100 mb-8">
-              <span className="text-accent">Certifications</span>
-            </h2>
-            <div className="bg-gray-50 dark:bg-slate-800 rounded-xl p-6 border border-gray-200 dark:border-slate-700 space-y-3">
-              {certifications.map((cert) => (
-                <div key={cert} className="flex gap-3 items-start text-gray-700 dark:text-gray-300">
-                  <span className="mt-1.5 shrink-0 w-1.5 h-1.5 rounded-full bg-accent" />
-                  {cert}
-                </div>
-              ))}
-            </div>
-          </div>
-
         </div>
       </section>
 

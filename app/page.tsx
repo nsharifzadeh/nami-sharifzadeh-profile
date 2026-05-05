@@ -32,6 +32,12 @@ const slides: CarouselSlide[] = [
     body: "Using Python, Pandas, NumPy, and machine learning fundamentals gained through UCLA Extension, I analyze and model data to surface insights that drive product and business decisions.",
     accent: "bg-emerald-500",
   },
+  {
+    label: "New Certificate",
+    headline: "Introduction to Linux — LFS101 Certified",
+    body: "Just earned the Linux Foundation's LFS101 certificate. A solid foundation in Linux fundamentals, command-line tools, and open-source principles — adding another layer to my systems and DevOps toolkit.",
+    accent: "bg-yellow-500",
+  },
 ];
 
 const articles = [

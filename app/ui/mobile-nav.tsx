@@ -9,7 +9,8 @@ export default function MobileNav() {
     { name: 'Home', href: '/' },
     { name: 'Projects', href: '/projects' },
     { name: 'About', href: '/about' },
-    { name: 'Contact', href: '/contact' }
+    { name: 'Certificates', href: '/certificates' },
+    { name: 'Contact', href: '/contact' },
   ];
 
   const toggleMenu = () => setIsOpen(!isOpen);
